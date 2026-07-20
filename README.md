@@ -1,0 +1,1 @@
+#Um sistema de comunicação universal e independente, construído com foco total em privacidade e 0% telemetria. Projetado para rodar nativamente em Desktop (Windows, macOS, Linux), Mobile (Android 17, iOS 26+), TV (tvOS 27+, Android TV) e sistemas emergentes como o HarmonyOS NEXT. Desenvolvido em Python com arquitetura agnóstica para garantir soberania de dados do usuário final.
